@@ -16,7 +16,7 @@ The application runs locally on **127.0.0.1:8000**.
 - Stress management tips and techniques  
 - Relaxation exercises and guidance  
 - Personalized suggestions for mental wellness  
-- Secure and easy-to-use system  
+- Secure and easy-to-use systaem  
 
 ## 🛠️ Technologies Used
 - Python  
